@@ -30,16 +30,6 @@
   </a>
 </div>
 
-## Featured projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [portfoliov2](https://github.com/hari-bhandari/portfoliov2) | My personal portfolio, live at [haribhandari.me](https://haribhandari.me) | React, Gatsby, styled-components |
-| [Sorting-Visualiser](https://github.com/hari-bhandari/Sorting-Visualiser) | Visualises the most common sorting algorithms step by step | JavaScript, React |
-| [blood-bank](https://github.com/hari-bhandari/blood-bank) | Donate, request or offer help with blood donations ([demo video](https://www.youtube.com/watch?v=se-w1yaQu8g)) | React, Node.js, Express |
-| [PDFLinkMerger](https://github.com/hari-bhandari/PDFLinkMerger) | Merge multiple PDFs straight from their links | Python |
-| [MarketPlace](https://github.com/hari-bhandari/MarketPlace) | REST API for a marketplace | TypeScript |
-
 ## GitHub stats
 
 <div align="center">
